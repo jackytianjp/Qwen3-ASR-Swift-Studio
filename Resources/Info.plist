@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Qwen3ASRStudio</string>
+<key>CFBundleIdentifier</key><string>dev.qwen3.asr-studio</string>
+<key>CFBundleName</key><string>Qwen3-ASR Studio</string>
+<key>CFBundleDisplayName</key><string>Qwen3-ASR Studio</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>NSMicrophoneUsageDescription</key><string>用于录制需要由 Qwen3-ASR 转写的音频。</string>
+<key>NSScreenCaptureUsageDescription</key><string>用于捕获系统播放的音频并进行本地实时转写。</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+</dict></plist>
